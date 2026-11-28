@@ -1,0 +1,13 @@
+{
+  "name": "berastoreapi-bbe6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready REST API for Bera's e-commerce platform with user auth, product & category management, cart, orders, admin endpoints, pagination, validation, rate limiting, and secure JWT authentication.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
